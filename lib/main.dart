@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:goldy/core/routing/routes.dart';
 
+import 'core/networking/dio_helper.dart';
 import 'core/routing/app_router.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await DioHelper.init();
   runApp(const MyApp());
 }
 
@@ -16,7 +19,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        brightness: Brightness.dark,
       ),
       initialRoute:AppRoutes.homeScreen,
       onGenerateRoute:AppRouter().generateRoute,

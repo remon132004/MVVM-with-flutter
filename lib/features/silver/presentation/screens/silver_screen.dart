@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:goldy/features/gold/data/repo/repo.dart';
 import 'package:goldy/features/silver/presentation/cubit/silver_states.dart';
 
 import '../../../../core/constants/app_colors.dart';
